@@ -1,0 +1,175 @@
+{
+  "sleep": 474.1818181818182,
+  "fitness": 11.636363636363637,
+  "study": 136.72727272727272,
+  "coding": 2.4545454545454546,
+  "class": 176.1818181818182,
+  "other": 360.6363636363636,
+  "total_tracked": 1161.8181818181818,
+  "free_time": 278.1818181818182,
+  "EI": 3.190909090909091,
+  "PAI": 339.1236363636365,
+  "expected_days": 110,
+  "valid_days": 110,
+  "days_sleep_below_420": 32,
+  "pct_days_sleep_below_420": 29.09090909090909,
+  "days_with_coding": 5,
+  "days_with_fitness": 23,
+  "days_full_class_absence": 48,
+  "weekday_weekend": {
+    "Weekday": {
+      "sleep": 435.875,
+      "fitness": 12.25,
+      "study": 142.75,
+      "coding": 3.0,
+      "class": 239.25,
+      "other": 315.875,
+      "free_time": 291.0,
+      "count": 80
+    },
+    "Weekend": {
+      "sleep": 576.3333333333334,
+      "fitness": 10.0,
+      "study": 120.66666666666667,
+      "coding": 1.0,
+      "class": 8.0,
+      "other": 480.0,
+      "free_time": 244.0,
+      "count": 30
+    }
+  },
+  "feelings": {
+    "Good": 75,
+    "Excellent": 26,
+    "Stressed": 6,
+    "Neutral": 2,
+    "Low": 1
+  },
+  "satisfaction": {
+    "Neutral": 68,
+    "Satisfied": 31,
+    "Unsatisfied": 7,
+    "Very Satisfied": 4
+  },
+  "energy": {
+    "Medium": 71,
+    "High": 33,
+    "Low": 6
+  },
+  "sleep_median": 420.0,
+  "coding_median": 0.0,
+  "p1_count": 36,
+  "p2_count": 74,
+  "correlations": {
+    "Sleep and energy": 0.17642119492918082,
+    "Coding and satisfaction": -0.11470510384055986,
+    "Study and satisfaction": -0.18116876876415094,
+    "Fitness and energy": -0.39995884860228004,
+    "Sleep and EI": 0.4100573122735269,
+    "Coding and EI": -0.1652763301944764
+  },
+  "notes": {
+    "Positive or routine": 96,
+    "Academic work": 8,
+    "Stress or energy": 3,
+    "Technical practice": 2,
+    "Other / no specific theme": 1
+  },
+  "indices": {
+    "PAI": {
+      "label": "Personal Activity Index",
+      "code": "PAI",
+      "Phase 1 (17 Aug-21 Sep)": 350.55277777777775,
+      "Phase 2 (22 Sep-04 Dec)": 333.56351351351356,
+      "Full season": 339.1236363636365,
+      "delta": -16.989264264264193,
+      "delta_pct": -4.8464212356160585
+    },
+    "TPI": {
+      "label": "Tech Productivity Index",
+      "code": "TPI",
+      "Phase 1 (17 Aug-21 Sep)": 7.5,
+      "Phase 2 (22 Sep-04 Dec)": 0.0,
+      "Full season": 2.4545454545454546,
+      "delta": -7.5,
+      "delta_pct": -100.0
+    },
+    "AAI": {
+      "label": "Academic Activity Index",
+      "code": "AAI",
+      "Phase 1 (17 Aug-21 Sep)": 401.94444444444446,
+      "Phase 2 (22 Sep-04 Dec)": 269.5945945945946,
+      "Full season": 312.90909090909093,
+      "delta": -132.34984984984987,
+      "delta_pct": -32.92739871869105
+    },
+    "PhAI": {
+      "label": "Physical Activity Index",
+      "code": "PhAI",
+      "Phase 1 (17 Aug-21 Sep)": 2.2222222222222223,
+      "Phase 2 (22 Sep-04 Dec)": 16.216216216216218,
+      "Full season": 11.636363636363637,
+      "delta": 13.993993993993996,
+      "delta_pct": 629.7297297297298
+    },
+    "SRI": {
+      "label": "Sleep & Recovery Index",
+      "code": "SRI",
+      "Phase 1 (17 Aug-21 Sep)": 459.72222222222223,
+      "Phase 2 (22 Sep-04 Dec)": 481.2162162162162,
+      "Full season": 474.1818181818182,
+      "delta": 21.493993993993968,
+      "delta_pct": 4.675430717726784
+    },
+    "ABI": {
+      "label": "Activity Balance Index",
+      "code": "ABI",
+      "Phase 1 (17 Aug-21 Sep)": 296.94444444444446,
+      "Phase 2 (22 Sep-04 Dec)": 269.05405405405406,
+      "Full season": 278.1818181818182,
+      "delta": -27.890390390390394,
+      "delta_pct": -9.392460748868608
+    },
+    "TUI": {
+      "label": "Time Utilization Index",
+      "code": "TUI",
+      "Phase 1 (17 Aug-21 Sep)": 1143.0555555555557,
+      "Phase 2 (22 Sep-04 Dec)": 1170.945945945946,
+      "Full season": 1161.8181818181818,
+      "delta": 27.890390390390394,
+      "delta_pct": 2.439985550556632
+    },
+    "EI": {
+      "label": "Experience Index",
+      "code": "EI",
+      "Phase 1 (17 Aug-21 Sep)": 3.0277777777777772,
+      "Phase 2 (22 Sep-04 Dec)": 3.2702702702702706,
+      "Full season": 3.190909090909091,
+      "delta": 0.24249249249249338,
+      "delta_pct": 8.008926357550243
+    },
+    "DCI": {
+      "label": "Data Continuity Index",
+      "code": "DCI",
+      "Phase 1 (17 Aug-21 Sep)": 100.0,
+      "Phase 2 (22 Sep-04 Dec)": 100.0,
+      "Full season": 100.0,
+      "delta": 0.0,
+      "delta_pct": 0.0
+    }
+  },
+  "audit": {
+    "window_start": "2026-08-17",
+    "window_end": "2026-12-04",
+    "expected_days": 110,
+    "source_rows_in_window": 110,
+    "valid_recorded_days": 110,
+    "missing_or_excluded_days": 0,
+    "missing_dates": [],
+    "invalid_rows": 0,
+    "duplicate_rows": 0,
+    "invalid_time_or_category_rows": 0,
+    "dci_percent": 100.0,
+    "dataset_sha256": "51067e829ee63470e637458ea412d58ca20e66c22ad22116f97066d879f2c96b"
+  }
+}
