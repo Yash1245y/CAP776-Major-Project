@@ -34,3 +34,15 @@ python src/build_sample_format_report.py --template PATH_TO_SAMPLE_REPORT.docx -
 ## Notes
 
 The project reports descriptive results for the recorded period. Correlations and scenario estimates are not causal claims or forecasts.
+
+
+## Jupyter notebook version
+
+The beginner-friendly analysis notebook and its matching Python file are:
+
+- `notebooks/major_project_viva_review.ipynb`
+- `src/major_project_viva_review.py`
+
+Install the project requirements, open the notebook in VS Code with the Jupyter extension, and run the cells from top to bottom. Start VS Code from the repository folder so the notebook can find `data/12620127.xlsx`. The results are saved in `output_viva_review/`.
+
+Project repository: https://github.com/Yash1245y/CAP776-Major-Project
